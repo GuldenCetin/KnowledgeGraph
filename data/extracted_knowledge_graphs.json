@@ -1,0 +1,1518 @@
+{
+  "total_articles": 9,
+  "successful_extractions": 9,
+  "extraction_rate": "100.0%",
+  "knowledge_graphs": [
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "Anysphere",
+          "type": "Şirket",
+          "properties": {
+            "name": "Anysphere",
+            "category": "Teknoloji",
+            "description": "AI-powered coding tool geliştiricisi"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "Cursor",
+          "type": "Ürün",
+          "properties": {
+            "name": "Cursor",
+            "category": "AI-powered coding tool",
+            "description": "Anysphere tarafından geliştirilen AI-powered coding tool"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "Thrive Capital",
+          "type": "Şirket",
+          "properties": {
+            "name": "Thrive Capital",
+            "category": "Yatırım şirketi",
+            "description": "Anysphere'in yatırımcısı"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "Andreessen Horowitz (a16z)",
+          "type": "Şirket",
+          "properties": {
+            "name": "Andreessen Horowitz (a16z)",
+            "category": "Yatırım şirketi",
+            "description": "Anysphere'in yatırımcısı"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "Accel",
+          "type": "Şirket",
+          "properties": {
+            "name": "Accel",
+            "category": "Yatırım şirketi",
+            "description": "Anysphere'in yatırımcısı"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "Windsurf (formerly known as Codeium)",
+          "type": "Şirket",
+          "properties": {
+            "name": "Windsurf (formerly known as Codeium)",
+            "category": "AI-powered coding startup",
+            "description": "Anysphere'in rakibi"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "OpenAI",
+          "type": "Şirket",
+          "properties": {
+            "name": "OpenAI",
+            "category": "AI şirketi",
+            "description": "Anysphere'in yatırımcısı ve Windsurf'in potansiyel alıcısı"
+          }
+        },
+        {
+          "id": "node8",
+          "label": "Index Ventures",
+          "type": "Şirket",
+          "properties": {
+            "name": "Index Ventures",
+            "category": "Yatırım şirketi",
+            "description": "Anysphere'in yatırımcısı"
+          }
+        },
+        {
+          "id": "node9",
+          "label": "Benchmark",
+          "type": "Şirket",
+          "properties": {
+            "name": "Benchmark",
+            "category": "Yatırım şirketi",
+            "description": "Anysphere'in yatırımcısı"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node2",
+          "type": "develops",
+          "properties": {
+            "description": "Anysphere, Cursor'u geliştirir",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node3",
+          "target": "node1",
+          "type": "invests_in",
+          "properties": {
+            "description": "Thrive Capital, Anysphere'e yatırım yapar",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node4",
+          "target": "node1",
+          "type": "invests_in",
+          "properties": {
+            "description": "Andreessen Horowitz (a16z), Anysphere'e yatırım yapar",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node5",
+          "target": "node1",
+          "type": "invests_in",
+          "properties": {
+            "description": "Accel, Anysphere'e yatırım yapar",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node6",
+          "target": "node1",
+          "type": "competes_with",
+          "properties": {
+            "description": "Windsurf, Anysphere'in rakibi",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node7",
+          "target": "node1",
+          "type": "invests_in",
+          "properties": {
+            "description": "OpenAI, Anysphere'e yatırım yapar",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node7",
+          "target": "node6",
+          "type": "potential_acquirer",
+          "properties": {
+            "description": "OpenAI, Windsurf'i potansiyel olarak satın almak istiyor",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node8",
+          "target": "node1",
+          "type": "invests_in",
+          "properties": {
+            "description": "Index Ventures, Anysphere'e yatırım yapar",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node9",
+          "target": "node1",
+          "type": "invests_in",
+          "properties": {
+            "description": "Benchmark, Anysphere'e yatırım yapar",
+            "strength": "yüksek"
+          }
+        }
+      ],
+      "article_id": 1,
+      "article_title": "Anysphere, which makes Cursor, has reportedly raised 900M at 9B valuation",
+      "extraction_timestamp": 1755622586.2936614,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "Duolingo",
+          "type": "Şirket",
+          "properties": {
+            "name": "Duolingo",
+            "category": "Eğitim Teknolojisi",
+            "description": "Dil öğrenme platformu"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "AI",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "Yapay Zeka",
+            "category": "Bilgisayar Bilimi",
+            "description": "Makine öğrenimi ve yapay zeka teknolojisi"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "Brian Merchant",
+          "type": "Kişi",
+          "properties": {
+            "name": "Brian Merchant",
+            "category": "Gazeteci",
+            "description": "Teknoloji ve iş konularında uzman gazeteci"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "The Atlantic",
+          "type": "Şirket",
+          "properties": {
+            "name": "The Atlantic",
+            "category": "Haber ve Yayın",
+            "description": "Haber ve analiz platformu"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "DOGE",
+          "type": "Şirket",
+          "properties": {
+            "name": "DOGE",
+            "category": "Şirket",
+            "description": "Federal çalışanları istihdam eden şirket"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node2",
+          "type": "kullanıyor",
+          "properties": {
+            "description": "Duolingo, AI teknolojisini kullanarak işgücünü azaltıyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node3",
+          "target": "node1",
+          "type": "haber_yapıyor",
+          "properties": {
+            "description": "Brian Merchant, Duolingo'nun AI kullanımını haber yapıyor",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node4",
+          "target": "node3",
+          "type": "çalışma_ortamı",
+          "properties": {
+            "description": "Brian Merchant, The Atlantic'te çalışıyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node5",
+          "target": "node2",
+          "type": "kullanıyor",
+          "properties": {
+            "description": "DOGE, AI teknolojisini kullanarak işgücünü azaltıyor",
+            "strength": "yüksek"
+          }
+        }
+      ],
+      "article_id": 2,
+      "article_title": "Is Duolingo the face of an AI jobs crisis?",
+      "extraction_timestamp": 1755622589.1893528,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "Revelo",
+          "type": "Şirket",
+          "properties": {
+            "name": "Revelo",
+            "category": "Teknoloji",
+            "description": "Latin Amerika'da geliştiriciler için tam yığın platformu"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "Lucas Mendes",
+          "type": "Kişi",
+          "properties": {
+            "name": "Lucas Mendes",
+            "category": "İş",
+            "description": "Revelo'nun kurucu ve CEO'su"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "Latin Amerika",
+          "type": "Yer",
+          "properties": {
+            "name": "Latin Amerika",
+            "category": "Coğrafya",
+            "description": "Kıta"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "AI",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "AI",
+            "category": "Yapay Zeka",
+            "description": "Yapay zeka teknolojisi"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "LLM",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "LLM",
+            "category": "Yapay Zeka",
+            "description": "Büyük dil modeli"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "Intuit",
+          "type": "Şirket",
+          "properties": {
+            "name": "Intuit",
+            "category": "Teknoloji",
+            "description": "Finansal yazılımlar şirketi"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "Oracle",
+          "type": "Şirket",
+          "properties": {
+            "name": "Oracle",
+            "category": "Teknoloji",
+            "description": "Veritabanı ve yazılım şirketi"
+          }
+        },
+        {
+          "id": "node8",
+          "label": "Dell",
+          "type": "Şirket",
+          "properties": {
+            "name": "Dell",
+            "category": "Teknoloji",
+            "description": "Bilgisayar ve teknoloji şirketi"
+          }
+        },
+        {
+          "id": "node9",
+          "label": "Terminal",
+          "type": "Şirket",
+          "properties": {
+            "name": "Terminal",
+            "category": "Teknoloji",
+            "description": "Geliştirici platformu şirketi"
+          }
+        },
+        {
+          "id": "node10",
+          "label": "Tecla",
+          "type": "Şirket",
+          "properties": {
+            "name": "Tecla",
+            "category": "Teknoloji",
+            "description": "Geliştirici platformu şirketi"
+          }
+        },
+        {
+          "id": "node11",
+          "label": "Near",
+          "type": "Şirket",
+          "properties": {
+            "name": "Near",
+            "category": "Teknoloji",
+            "description": "Geliştirici platformu şirketi"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node2",
+          "type": "founded_by",
+          "properties": {
+            "description": "Revelo, Lucas Mendes tarafından kuruldu",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node3",
+          "type": "located_in",
+          "properties": {
+            "description": "Revelo, Latin Amerika'da faaliyet gösterir",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node4",
+          "type": "uses",
+          "properties": {
+            "description": "Revelo, AI teknolojisini kullanır",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node5",
+          "type": "develops",
+          "properties": {
+            "description": "Revelo, LLM modelleri geliştirir",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node6",
+          "type": "partnership_with",
+          "properties": {
+            "description": "Revelo, Intuit ile ortaklık yapar",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node7",
+          "type": "partnership_with",
+          "properties": {
+            "description": "Revelo, Oracle ile ortaklık yapar",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node8",
+          "type": "partnership_with",
+          "properties": {
+            "description": "Revelo, Dell ile ortaklık yapar",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node9",
+          "type": "competes_with",
+          "properties": {
+            "description": "Revelo, Terminal ile rekabet eder",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node10",
+          "type": "competes_with",
+          "properties": {
+            "description": "Revelo, Tecla ile rekabet eder",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node11",
+          "type": "competes_with",
+          "properties": {
+            "description": "Revelo, Near ile rekabet eder",
+            "strength": "Medium"
+          }
+        }
+      ],
+      "article_id": 3,
+      "article_title": "Revelos LatAm talent network sees strong demand from US companies, thanks to AI",
+      "extraction_timestamp": 1755622592.8581793,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "ChatGPT",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "ChatGPT",
+            "category": "Chatbot",
+            "description": "AI-powered chatbot"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "Oxford Internet Institute",
+          "type": "Kurum",
+          "properties": {
+            "name": "Oxford Internet Institute",
+            "category": "Araştırma Enstitüsü",
+            "description": "Oxford Üniversitesi'ne bağlı araştırma enstitüsü"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "Adam Mahdi",
+          "type": "Kişi",
+          "properties": {
+            "name": "Adam Mahdi",
+            "category": "Araştırmacı",
+            "description": "Oxford Internet Institute direktörü"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "GPT-4",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "GPT-4",
+            "category": "AI Modeli",
+            "description": "ChatGPT'nin kullandığı AI modeli"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "Coherence",
+          "type": "Şirket",
+          "properties": {
+            "name": "Coherence",
+            "category": "Teknoloji Şirketi",
+            "description": "AI teknolojileri geliştiren şirket"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "Meta",
+          "type": "Şirket",
+          "properties": {
+            "name": "Meta",
+            "category": "Teknoloji Şirketi",
+            "description": "Sosyal medya ve AI teknolojileri geliştiren şirket"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "Llama 3",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "Llama 3",
+            "category": "AI Modeli",
+            "description": "Meta'nın geliştirdiği AI modeli"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node4",
+          "type": "uses",
+          "properties": {
+            "description": "ChatGPT, GPT-4 AI modelini kullanıyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node2",
+          "target": "node3",
+          "type": "employs",
+          "properties": {
+            "description": "Oxford Internet Institute, Adam Mahdi'yi istihdam ediyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node3",
+          "target": "node1",
+          "type": "researches",
+          "properties": {
+            "description": "Adam Mahdi, ChatGPT'yi araştırıyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node5",
+          "target": "node1",
+          "type": "competes_with",
+          "properties": {
+            "description": "Coherence, ChatGPT ile rekabet ediyor",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node6",
+          "target": "node7",
+          "type": "develops",
+          "properties": {
+            "description": "Meta, Llama 3 AI modelini geliştiriyor",
+            "strength": "yüksek"
+          }
+        }
+      ],
+      "article_id": 4,
+      "article_title": "People struggle to get useful health advice from chatbots, study finds",
+      "extraction_timestamp": 1755622595.6900456,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "Recraft",
+          "type": "Şirket",
+          "properties": {
+            "name": "Recraft",
+            "category": "Teknoloji",
+            "description": "Gizli bir AI modeli geliştiren startup"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "DALL-E",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "DALL-E",
+            "category": "AI Modeli",
+            "description": "OpenAI tarafından geliştirilen bir AI modeli"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "Midjourney",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "Midjourney",
+            "category": "AI Modeli",
+            "description": "Popüler bir AI modeli"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "Accel",
+          "type": "Şirket",
+          "properties": {
+            "name": "Accel",
+            "category": "Yatırım Şirketi",
+            "description": "Recraft'ın yatırımını sağlayan şirket"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "Khosla Ventures",
+          "type": "Şirket",
+          "properties": {
+            "name": "Khosla Ventures",
+            "category": "Yatırım Şirketi",
+            "description": "Recraft'ın yatırımını sağlayan şirket"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "Madrona",
+          "type": "Şirket",
+          "properties": {
+            "name": "Madrona",
+            "category": "Yatırım Şirketi",
+            "description": "Recraft'ın yatırımını sağlayan şirket"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "San Francisco",
+          "type": "Yer",
+          "properties": {
+            "name": "San Francisco",
+            "category": "Şehir",
+            "description": "Recraft'ın bulunduğu şehir"
+          }
+        },
+        {
+          "id": "node8",
+          "label": "Anna Veronika Dorogush",
+          "type": "Kişi",
+          "properties": {
+            "name": "Anna Veronika Dorogush",
+            "category": "Kişi",
+            "description": "Recraft'ın kurucusu ve CEO'su"
+          }
+        },
+        {
+          "id": "node9",
+          "label": "Yandex",
+          "type": "Şirket",
+          "properties": {
+            "name": "Yandex",
+            "category": "Teknoloji",
+            "description": "Rusya merkezli bir teknoloji şirketi"
+          }
+        },
+        {
+          "id": "node10",
+          "label": "Google",
+          "type": "Şirket",
+          "properties": {
+            "name": "Google",
+            "category": "Teknoloji",
+            "description": "Dünya lideri bir teknoloji şirketi"
+          }
+        },
+        {
+          "id": "node11",
+          "label": "Microsoft",
+          "type": "Şirket",
+          "properties": {
+            "name": "Microsoft",
+            "category": "Teknoloji",
+            "description": "Dünya lideri bir teknoloji şirketi"
+          }
+        },
+        {
+          "id": "node12",
+          "label": "Adobe Firefly",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "Adobe Firefly",
+            "category": "AI Modeli",
+            "description": "Adobe tarafından geliştirilen bir AI modeli"
+          }
+        },
+        {
+          "id": "node13",
+          "label": "Stable Diffusion",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "Stable Diffusion",
+            "category": "AI Modeli",
+            "description": "Popüler bir AI modeli"
+          }
+        },
+        {
+          "id": "node14",
+          "label": "Black Forest Labs",
+          "type": "Şirket",
+          "properties": {
+            "name": "Black Forest Labs",
+            "category": "Teknoloji",
+            "description": "AI modelleri geliştiren bir şirket"
+          }
+        },
+        {
+          "id": "node15",
+          "label": "Canva",
+          "type": "Şirket",
+          "properties": {
+            "name": "Canva",
+            "category": "Teknoloji",
+            "description": "Tasarım araçları geliştiren bir şirket"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node2",
+          "type": "competes_with",
+          "properties": {
+            "description": "Recraft, DALL-E ile rekabet ediyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node3",
+          "type": "competes_with",
+          "properties": {
+            "description": "Recraft, Midjourney ile rekabet ediyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node4",
+          "type": "partnership_with",
+          "properties": {
+            "description": "Recraft, Accel ile ortaklık yapıyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node5",
+          "type": "partnership_with",
+          "properties": {
+            "description": "Recraft, Khosla Ventures ile ortaklık yapıyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node6",
+          "type": "partnership_with",
+          "properties": {
+            "description": "Recraft, Madrona ile ortaklık yapıyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node7",
+          "type": "located_in",
+          "properties": {
+            "description": "Recraft, San Francisco'da bulunuyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node8",
+          "type": "founded_by",
+          "properties": {
+            "description": "Recraft, Anna Veronika Dorogush tarafından kuruldu",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node8",
+          "target": "node9",
+          "type": "worked_at",
+          "properties": {
+            "description": "Anna Veronika Dorogush, Yandex'de çalıştı",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node8",
+          "target": "node10",
+          "type": "worked_at",
+          "properties": {
+            "description": "Anna Veronika Dorogush, Google'da çalıştı",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node8",
+          "target": "node11",
+          "type": "worked_at",
+          "properties": {
+            "description": "Anna Veronika Dorogush, Microsoft'ta çalıştı",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node12",
+          "type": "competes_with",
+          "properties": {
+            "description": "Recraft, Adobe Firefly ile rekabet ediyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node13",
+          "type": "competes_with",
+          "properties": {
+            "description": "Recraft, Stable Diffusion ile rekabet ediyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node14",
+          "type": "competes_with",
+          "properties": {
+            "description": "Recraft, Black Forest Labs ile rekabet ediyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node15",
+          "type": "competes_with",
+          "properties": {
+            "description": "Recraft, Canva ile rekabet ediyor",
+            "strength": "yüksek"
+          }
+        }
+      ],
+      "article_id": 5,
+      "article_title": "A stealth AI model beat DALL-E and Midjourney on a popular benchmark  its creator just landed 30M",
+      "extraction_timestamp": 1755622600.3852134,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "Mistral AI",
+          "type": "Şirket",
+          "properties": {
+            "name": "Mistral AI",
+            "category": "Teknoloji",
+            "description": "Fransız AI şirketi"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "Le Chat",
+          "type": "Ürün",
+          "properties": {
+            "name": "Le Chat",
+            "category": "AI Asistanı",
+            "description": "Mistral AI'nin chat asistanı"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "OpenAI",
+          "type": "Şirket",
+          "properties": {
+            "name": "OpenAI",
+            "category": "Teknoloji",
+            "description": "AI şirketi"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "Emmanuel Macron",
+          "type": "Kişi",
+          "properties": {
+            "name": "Emmanuel Macron",
+            "category": "Siyesi",
+            "description": "Fransa Cumhurbaşkanı"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "Fransa",
+          "type": "Yer",
+          "properties": {
+            "name": "Fransa",
+            "category": "Ülke",
+            "description": "Avrupa ülkesi"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "ChatGPT",
+          "type": "Ürün",
+          "properties": {
+            "name": "ChatGPT",
+            "category": "AI Asistanı",
+            "description": "OpenAI'nin chat asistanı"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "Mistral OCR",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "Mistral OCR",
+            "category": "Optik karakter tanıma",
+            "description": "Mistral AI'nin OCR API'si"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node2",
+          "type": "develops",
+          "properties": {
+            "description": "Mistral AI, Le Chat'i geliştirdi",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node3",
+          "type": "competes_with",
+          "properties": {
+            "description": "Mistral AI, OpenAI ile rekabet ediyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node4",
+          "target": "node1",
+          "type": "supports",
+          "properties": {
+            "description": "Emmanuel Macron, Mistral AI'yi destekledi",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node5",
+          "type": "located_in",
+          "properties": {
+            "description": "Mistral AI, Fransa'da bulunuyor",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node3",
+          "target": "node6",
+          "type": "develops",
+          "properties": {
+            "description": "OpenAI, ChatGPT'yi geliştirdi",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node7",
+          "type": "develops",
+          "properties": {
+            "description": "Mistral AI, Mistral OCR'yi geliştirdi",
+            "strength": "yüksek"
+          }
+        }
+      ],
+      "article_id": 6,
+      "article_title": "What is Mistral AI? Everything to know about the OpenAI competitor",
+      "extraction_timestamp": 1755622603.2632146,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "Anduril",
+          "type": "Şirket",
+          "properties": {
+            "name": "Anduril",
+            "category": "Teknoloji",
+            "description": "Anduril şirketinin genel tanımı"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "Klas",
+          "type": "Şirket",
+          "properties": {
+            "name": "Klas",
+            "category": "Teknoloji",
+            "description": "Dublin merkezli teknoloji şirketi"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "Menace-T",
+          "type": "Ürün",
+          "properties": {
+            "name": "Menace-T",
+            "category": "Teknoloji",
+            "description": "Anduril tarafından geliştirilen bir ürün"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "Voyager",
+          "type": "Ürün",
+          "properties": {
+            "name": "Voyager",
+            "category": "Teknoloji",
+            "description": "Klas tarafından geliştirilen bir ürün"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "Lattice",
+          "type": "Yazılım",
+          "properties": {
+            "name": "Lattice",
+            "category": "Teknoloji",
+            "description": "Anduril tarafından geliştirilen bir yazılım"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "Microsoft",
+          "type": "Şirket",
+          "properties": {
+            "name": "Microsoft",
+            "category": "Teknoloji",
+            "description": "Microsoft şirketinin genel tanımı"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "IVAS",
+          "type": "Proje",
+          "properties": {
+            "name": "IVAS",
+            "category": "Teknoloji",
+            "description": "Askeri bir proje"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node2",
+          "type": "satın_alma",
+          "properties": {
+            "description": "Anduril, Klas'ı satın aldı",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node3",
+          "type": "geliştirme",
+          "properties": {
+            "description": "Anduril, Menace-T'yi geliştirdi",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node2",
+          "target": "node4",
+          "type": "geliştirme",
+          "properties": {
+            "description": "Klas, Voyager'ı geliştirdi",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node5",
+          "type": "geliştirme",
+          "properties": {
+            "description": "Anduril, Lattice'i geliştirdi",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node6",
+          "type": "iş_birliği",
+          "properties": {
+            "description": "Anduril ve Microsoft arasında iş birliği",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node6",
+          "target": "node7",
+          "type": "geliştirme",
+          "properties": {
+            "description": "Microsoft, IVAS projesini geliştirdi",
+            "strength": "yüksek"
+          }
+        }
+      ],
+      "article_id": 7,
+      "article_title": "Anduril is working on the difficult AI-related task of real-time edge computing",
+      "extraction_timestamp": 1755622606.1460893,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "OpenAI",
+          "type": "Company",
+          "properties": {
+            "name": "OpenAI",
+            "category": "Artificial Intelligence",
+            "description": "AI research and development company"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "Nonprofit Division",
+          "type": "Organization",
+          "properties": {
+            "name": "Nonprofit Division",
+            "category": "Nonprofit",
+            "description": "OpenAI's nonprofit division"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "For-Profit Organization",
+          "type": "Organization",
+          "properties": {
+            "name": "For-Profit Organization",
+            "category": "For-Profit",
+            "description": "OpenAI's for-profit organization"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "Public Benefit Corporation (PBC)",
+          "type": "Organization",
+          "properties": {
+            "name": "Public Benefit Corporation (PBC)",
+            "category": "Public Benefit Corporation",
+            "description": "Type of organization that prioritizes public benefit"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "Bret Taylor",
+          "type": "Person",
+          "properties": {
+            "name": "Bret Taylor",
+            "category": "Business Leader",
+            "description": "OpenAI Board Chairman"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "Elon Musk",
+          "type": "Person",
+          "properties": {
+            "name": "Elon Musk",
+            "category": "Entrepreneur",
+            "description": "Early OpenAI investor"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "Delaware",
+          "type": "Location",
+          "properties": {
+            "name": "Delaware",
+            "category": "US State",
+            "description": "State in the United States"
+          }
+        },
+        {
+          "id": "node8",
+          "label": "California",
+          "type": "Location",
+          "properties": {
+            "name": "California",
+            "category": "US State",
+            "description": "State in the United States"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node1",
+          "target": "node2",
+          "type": "founded_by",
+          "properties": {
+            "description": "OpenAI was founded as a nonprofit",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node2",
+          "target": "node3",
+          "type": "controls",
+          "properties": {
+            "description": "Nonprofit division controls for-profit organization",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node3",
+          "target": "node4",
+          "type": "transitions_to",
+          "properties": {
+            "description": "For-profit organization transitions to Public Benefit Corporation",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node5",
+          "type": "led_by",
+          "properties": {
+            "description": "OpenAI is led by Bret Taylor",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node6",
+          "type": "investor",
+          "properties": {
+            "description": "Elon Musk is an early investor in OpenAI",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node6",
+          "target": "node1",
+          "type": "opposes",
+          "properties": {
+            "description": "Elon Musk opposes OpenAI's planned transition",
+            "strength": "Strong"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node7",
+          "type": "located_in",
+          "properties": {
+            "description": "OpenAI is located in Delaware",
+            "strength": "Medium"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node8",
+          "type": "located_in",
+          "properties": {
+            "description": "OpenAI is located in California",
+            "strength": "Medium"
+          }
+        }
+      ],
+      "article_id": 8,
+      "article_title": "OpenAI reverses course, says its nonprofit will remain in control of its business operations",
+      "extraction_timestamp": 1755622609.1643767,
+      "extraction_method": "groq"
+    },
+    {
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "Microsoft",
+          "type": "Şirket",
+          "properties": {
+            "name": "Microsoft",
+            "category": "Teknoloji",
+            "description": "Amerikan çok uluslu teknoloji şirketi"
+          }
+        },
+        {
+          "id": "node2",
+          "label": "Satya Nadella",
+          "type": "Kişi",
+          "properties": {
+            "name": "Satya Nadella",
+            "category": "CEO",
+            "description": "Microsoft CEO'su"
+          }
+        },
+        {
+          "id": "node3",
+          "label": "Etsy",
+          "type": "Şirket",
+          "properties": {
+            "name": "Etsy",
+            "category": "E-ticaret",
+            "description": "Amerikan e-ticaret şirketi"
+          }
+        },
+        {
+          "id": "node4",
+          "label": "Josh Silverman",
+          "type": "Kişi",
+          "properties": {
+            "name": "Josh Silverman",
+            "category": "CEO",
+            "description": "Etsy CEO'su"
+          }
+        },
+        {
+          "id": "node5",
+          "label": "Uber",
+          "type": "Şirket",
+          "properties": {
+            "name": "Uber",
+            "category": "Ulaşım",
+            "description": "Amerikan ulaşım şirketi"
+          }
+        },
+        {
+          "id": "node6",
+          "label": "Dara Khosrowshahi",
+          "type": "Kişi",
+          "properties": {
+            "name": "Dara Khosrowshahi",
+            "category": "CEO",
+            "description": "Uber CEO'su"
+          }
+        },
+        {
+          "id": "node7",
+          "label": "Yapay Zeka",
+          "type": "Teknoloji",
+          "properties": {
+            "name": "Yapay Zeka",
+            "category": "Bilgisayar Bilimi",
+            "description": "Makine öğrenimi ve yapay zeka teknolojisi"
+          }
+        },
+        {
+          "id": "node8",
+          "label": "Bilgisayar Bilimi",
+          "type": "Konsept",
+          "properties": {
+            "name": "Bilgisayar Bilimi",
+            "category": "Eğitim",
+            "description": "Bilgisayar bilimi ve programlama eğitimi"
+          }
+        },
+        {
+          "id": "node9",
+          "label": "ABD",
+          "type": "Ülke",
+          "properties": {
+            "name": "Amerika Birleşik Devletleri",
+            "category": "Ülke",
+            "description": "Kuzey Amerika'da bir ülke"
+          }
+        },
+        {
+          "id": "node10",
+          "label": "Donald Trump",
+          "type": "Kişi",
+          "properties": {
+            "name": "Donald Trump",
+            "category": "Siyesi",
+            "description": "Amerika Birleşik Devletleri'nin 45. başkanı"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "source": "node2",
+          "target": "node1",
+          "type": "works_at",
+          "properties": {
+            "description": "Satya Nadella, Microsoft'un CEO'sudur",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node4",
+          "target": "node3",
+          "type": "works_at",
+          "properties": {
+            "description": "Josh Silverman, Etsy'nin CEO'sudur",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node6",
+          "target": "node5",
+          "type": "works_at",
+          "properties": {
+            "description": "Dara Khosrowshahi, Uber'in CEO'sudur",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node1",
+          "target": "node7",
+          "type": "kullanır",
+          "properties": {
+            "description": "Microsoft, yapay zeka teknolojisini kullanır",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node3",
+          "target": "node7",
+          "type": "kullanır",
+          "properties": {
+            "description": "Etsy, yapay zeka teknolojisini kullanır",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node5",
+          "target": "node7",
+          "type": "kullanır",
+          "properties": {
+            "description": "Uber, yapay zeka teknolojisini kullanır",
+            "strength": "orta"
+          }
+        },
+        {
+          "source": "node9",
+          "target": "node8",
+          "type": "located_in",
+          "properties": {
+            "description": "Bilgisayar bilimi eğitimi, ABD'de verilir",
+            "strength": "yüksek"
+          }
+        },
+        {
+          "source": "node10",
+          "target": "node9",
+          "type": "başkan",
+          "properties": {
+            "description": "Donald Trump, ABD'nin 45. başkanıdır",
+            "strength": "yüksek"
+          }
+        }
+      ],
+      "article_id": 9,
+      "article_title": "Over 250 CEOs sign open letter supporting K-12 AI and computer science education",
+      "extraction_timestamp": 1755622612.545284,
+      "extraction_method": "groq"
+    }
+  ],
+  "extraction_method": "groq_api"
+}

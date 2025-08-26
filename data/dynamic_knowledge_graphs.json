@@ -1,0 +1,1784 @@
+{
+  "ontology_schema": {
+    "entities": {},
+    "relations": {},
+    "domain": "news",
+    "confidence_score": 0.0
+  },
+  "data_structure": {
+    "fields": {
+      "title": "str",
+      "summary": "str",
+      "date": "str",
+      "link": "str",
+      "full_content": "str"
+    },
+    "samples": {
+      "title": [
+        "Anysphere, which makes Cursor, has reportedly raised $900M at $9B valuation",
+        "Is Duolingo the face of an AI jobs crisis?",
+        "Revelo’s LatAm talent network sees strong demand from US companies, thanks to AI",
+        "People struggle to get useful health advice from chatbots, study finds",
+        "A stealth AI model beat DALL-E and Midjourney on a popular benchmark — its creator just landed $30M"
+      ],
+      "summary": [
+        "Anysphere, the company behind Cursor, has reportedly raised $900 million at a $9 billion valuation from Thrive, a16z, and Accel.",
+        "An article discussing whether Duolingo is the face of an AI jobs crisis.",
+        "Revelo's LatAm talent network is seeing strong demand from US companies, driven by advancements in AI.",
+        "A study reveals that people find it challenging to obtain useful health advice from chatbots.",
+        "A stealth AI model outperformed DALL-E and Midjourney on a popular benchmark, securing $30M for its creator."
+      ],
+      "date": [
+        "2025/05/04/",
+        "2025/05/04/",
+        "2025/05/04/",
+        "2025/05/05/",
+        "2025/05/05/"
+      ],
+      "link": [
+        "https://techcrunch.com/2025/05/04/cursor-is-reportedly-raising-funds-at-9-billion-valuation-from-thrive-a16z-and-accel/",
+        "https://techcrunch.com/2025/05/04/is-duolingo-the-face-of-an-ai-jobs-crisis/",
+        "https://techcrunch.com/2025/05/04/revelos-latam-talent-network-sees-strong-demand-from-us-companies-thanks-to-ai/",
+        "https://techcrunch.com/2025/05/05/people-struggle-to-get-useful-health-advice-from-chatbots-study-finds/",
+        "https://techcrunch.com/2025/05/05/a-stealth-ai-model-beat-dall-e-and-midjourney-on-a-popular-benchmark-its-creator-just-landed-30m/"
+      ],
+      "full_content": [
+        "Posted: Anysphere, the maker of AI-powered coding tool Cursor, has attracted $900 million in a fresh round of funding led by Thrive Capital, The Financial Times reported, citing anonymous sources familiar with the deal. Andreessen Horowitz (a16z) and Accel are also participating in the round, which ",
+        "Posted: Duolingo announced plans this week to replace contractors with AI and become an “AI-first” company — a move that journalist Brian Merchant pointed to as a sign that the AI jobs crisis “is here, now.” In fact, Merchant spoke to a former Duolingo contractor who said this isn’t even a new polic",
+        "While many tech companies are mandating that their employees return to their offices, and putting an emphasis on building in-person teams, they are also turning in droves to Latin America to find developer talent — especially for post-training AI models. Revelo, a full-stack platform of vetted devel",
+        "With long waiting lists and rising costs in overburdened healthcare systems, many people are turning to AI-powered chatbots like ChatGPT for medical self-diagnosis. About one in six American adults already use chatbots for health advice at least monthly, according to one recent survey. But placing t",
+        "Recraft, the startup behind a mysterious image model that beat OpenAI’s DALL-E and Midjourney on a respected industry benchmark last year, has raised a $30 million Series B round led by Accel, it exclusively told TechCrunch.  Other investors in the round include Khosla Ventures and Madrona. Based in"
+      ]
+    },
+    "field_stats": {
+      "title": {
+        "null_count": 0,
+        "unique_count": 5
+      },
+      "summary": {
+        "null_count": 0,
+        "unique_count": 5
+      },
+      "date": {
+        "null_count": 0,
+        "unique_count": 2
+      },
+      "link": {
+        "null_count": 0,
+        "unique_count": 5
+      },
+      "full_content": {
+        "null_count": 0,
+        "unique_count": 5
+      }
+    },
+    "domain_context": "news",
+    "data_count": 5
+  },
+  "total_items": 19,
+  "successful_extractions": 16,
+  "extraction_rate": "84.2%",
+  "knowledge_graphs": [
+    {
+      "nodes": [
+        {
+          "id": "anysphere_company",
+          "label": "Anysphere",
+          "type": "COMPANY",
+          "properties": {
+            "name": "Anysphere",
+            "category": "Technology",
+            "description": "A company that makes AI-powered coding tools"
+          },
+          "name": "Anysphere"
+        },
+        {
+          "id": "cursor_product",
+          "label": "Cursor",
+          "type": "PRODUCT",
+          "properties": {
+            "name": "Cursor",
+            "category": "AI-powered coding tool",
+            "description": "An AI-powered coding tool made by Anysphere"
+          },
+          "name": "Cursor"
+        },
+        {
+          "id": "thrive_capital_investor",
+          "label": "Thrive Capital",
+          "type": "INVESTOR",
+          "properties": {
+            "name": "Thrive Capital",
+            "category": "Venture Capital",
+            "description": "A venture capital firm that invests in technology companies"
+          },
+          "name": "Thrive Capital"
+        },
+        {
+          "id": "andreessen_horowitz_investor",
+          "label": "Andreessen Horowitz",
+          "type": "INVESTOR",
+          "properties": {
+            "name": "Andreessen Horowitz",
+            "category": "Venture Capital",
+            "description": "A venture capital firm that invests in technology companies"
+          },
+          "name": "Andreessen Horowitz"
+        },
+        {
+          "id": "accel_investor",
+          "label": "Accel",
+          "type": "INVESTOR",
+          "properties": {
+            "name": "Accel",
+            "category": "Venture Capital",
+            "description": "A venture capital firm that invests in technology companies"
+          },
+          "name": "Accel"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "anysphere_company",
+          "target": "cursor_product",
+          "type": "CREATED",
+          "properties": {
+            "description": "Anysphere created Cursor",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "thrive_capital_investor",
+          "target": "anysphere_company",
+          "type": "INVESTED_IN",
+          "properties": {
+            "description": "Thrive Capital invested in Anysphere",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "andreessen_horowitz_investor",
+          "target": "anysphere_company",
+          "type": "INVESTED_IN",
+          "properties": {
+            "description": "Andreessen Horowitz invested in Anysphere",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "accel_investor",
+          "target": "anysphere_company",
+          "type": "INVESTED_IN",
+          "properties": {
+            "description": "Accel invested in Anysphere",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204602.2984946,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Anysphere, which makes Cursor, has reportedly rais",
+      "item_title": "Anysphere, which makes Cursor, has reportedly raised $900M at $9B valuation"
+    },
+    {
+      "nodes": [
+        {
+          "id": "duolingo_organization",
+          "label": "Duolingo",
+          "type": "Organization",
+          "properties": {
+            "name": "Duolingo",
+            "category": "Company",
+            "description": "A language-learning platform"
+          },
+          "name": "Duolingo"
+        },
+        {
+          "id": "ai_jobs_crisis_concept",
+          "label": "AI Jobs Crisis",
+          "type": "Concept",
+          "properties": {
+            "name": "AI Jobs Crisis",
+            "category": "Economic Issue",
+            "description": "A crisis related to job losses due to AI"
+          },
+          "name": "AI Jobs Crisis"
+        },
+        {
+          "id": "article_article",
+          "label": "Article",
+          "type": "Article",
+          "properties": {
+            "name": "Is Duolingo the face of an AI jobs crisis?",
+            "category": "News Article",
+            "description": "An article discussing Duolingo and AI jobs crisis"
+          },
+          "name": "Article"
+        },
+        {
+          "id": "brian_merchant_person",
+          "label": "Brian Merchant",
+          "type": "Person",
+          "properties": {
+            "name": "Brian Merchant",
+            "category": "Journalist",
+            "description": "A journalist who commented on Duolingo and AI jobs crisis"
+          },
+          "name": "Brian Merchant"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "duolingo_organization",
+          "target": "ai_jobs_crisis_concept",
+          "type": "DESCRIBES",
+          "properties": {
+            "description": "Duolingo is described in the context of AI jobs crisis",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "article_article",
+          "target": "duolingo_organization",
+          "type": "MENTIONS",
+          "properties": {
+            "description": "The article mentions Duolingo",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "article_article",
+          "target": "ai_jobs_crisis_concept",
+          "type": "DESCRIBES",
+          "properties": {
+            "description": "The article describes the AI jobs crisis",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "duolingo_organization",
+          "target": "brian_merchant_person",
+          "type": "POINTS_TO",
+          "properties": {
+            "description": "Duolingo's announcement is pointed to by Brian Merchant as a sign of AI jobs crisis",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "duolingo_organization",
+          "target": "article_article",
+          "type": "ANNOUNCES",
+          "properties": {
+            "description": "Duolingo announces plans to replace contractors with AI, as discussed in the article",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204604.8626378,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Is Duolingo the face of an AI jobs crisis?",
+      "item_title": "Is Duolingo the face of an AI jobs crisis?"
+    },
+    {
+      "nodes": [
+        {
+          "id": "revelo_company",
+          "label": "Revelo",
+          "type": "Company",
+          "properties": {
+            "name": "Revelo",
+            "category": "Tech",
+            "description": "A full-stack platform of vetted developers"
+          },
+          "name": "Revelo"
+        },
+        {
+          "id": "us_companies_company",
+          "label": "US Companies",
+          "type": "Company",
+          "properties": {
+            "name": "US Companies",
+            "category": "Tech",
+            "description": "Companies based in the United States"
+          },
+          "name": "US Companies"
+        },
+        {
+          "id": "latin_america_region",
+          "label": "Latin America",
+          "type": "Region",
+          "properties": {
+            "name": "Latin America",
+            "category": "Geographic",
+            "description": "A region in the Americas"
+          },
+          "name": "Latin America"
+        },
+        {
+          "id": "ai_technology",
+          "label": "AI",
+          "type": "Technology",
+          "properties": {
+            "name": "AI",
+            "category": "Artificial Intelligence",
+            "description": "Artificial Intelligence technology"
+          },
+          "name": "AI"
+        },
+        {
+          "id": "tech_industry_industry",
+          "label": "Tech Industry",
+          "type": "Industry",
+          "properties": {
+            "name": "Tech Industry",
+            "category": "Technology",
+            "description": "The industry related to technology and computing"
+          },
+          "name": "Tech Industry"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "us_companies_company",
+          "target": "revelo_company",
+          "type": "HAS_DEMAND_FROM",
+          "properties": {
+            "description": "US companies have a strong demand for Revelo's services",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "revelo_company",
+          "target": "latin_america_region",
+          "type": "OPERATES_IN",
+          "properties": {
+            "description": "Revelo operates its talent network in Latin America",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "revelo_company",
+          "target": "ai_technology",
+          "type": "USES",
+          "properties": {
+            "description": "Revelo's talent network is driven by advancements in AI",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "revelo_company",
+          "target": "tech_industry_industry",
+          "type": "PART_OF",
+          "properties": {
+            "description": "Revelo is part of the tech industry",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "us_companies_company",
+          "target": "ai_technology",
+          "type": "DRIVEN_BY",
+          "properties": {
+            "description": "Demand from US companies is driven by advancements in AI",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204608.5122688,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Revelo’s LatAm talent network sees strong demand f",
+      "item_title": "Revelo’s LatAm talent network sees strong demand from US companies, thanks to AI"
+    },
+    {
+      "nodes": [
+        {
+          "id": "people_struggle_to_get_useful_",
+          "label": "People struggle to get useful health advice from chatbots",
+          "type": "Article",
+          "properties": {
+            "name": "People struggle to get useful health advice from chatbots",
+            "category": "health",
+            "description": "An article about the challenges of getting useful health advice from chatbots."
+          },
+          "name": "People struggle to get useful health advice from chatbots"
+        },
+        {
+          "id": "study_on_chatbots_for_health_a",
+          "label": "Study on chatbots for health advice",
+          "type": "Study",
+          "properties": {
+            "name": "Study on chatbots for health advice",
+            "category": "research",
+            "description": "A study revealing the difficulties people face in obtaining useful health advice from chatbots."
+          },
+          "name": "Study on chatbots for health advice"
+        },
+        {
+          "id": "chatgpt_chatbot",
+          "label": "ChatGPT",
+          "type": "Chatbot",
+          "properties": {
+            "name": "ChatGPT",
+            "category": "AI-powered",
+            "description": "An AI-powered chatbot used for medical self-diagnosis."
+          },
+          "name": "ChatGPT"
+        },
+        {
+          "id": "overburdened_healthcare_system",
+          "label": "Overburdened Healthcare System",
+          "type": "HealthcareSystem",
+          "properties": {
+            "name": "Overburdened Healthcare System",
+            "category": "medical",
+            "description": "A healthcare system facing long waiting lists and rising costs."
+          },
+          "name": "Overburdened Healthcare System"
+        },
+        {
+          "id": "recent_survey_on_chatbot_usage",
+          "label": "Recent Survey on Chatbot Usage",
+          "type": "Survey",
+          "properties": {
+            "name": "Recent Survey on Chatbot Usage",
+            "category": "research",
+            "description": "A survey indicating that about one in six American adults use chatbots for health advice at least monthly."
+          },
+          "name": "Recent Survey on Chatbot Usage"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "people_struggle_to_get_useful_",
+          "target": "study_on_chatbots_for_health_a",
+          "type": "MENTIONS",
+          "properties": {
+            "description": "The article mentions the study on chatbots for health advice.",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "study_on_chatbots_for_health_a",
+          "target": "chatgpt_chatbot",
+          "type": "REVEALS",
+          "properties": {
+            "description": "The study reveals the challenges of using chatbots like ChatGPT for health advice.",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "overburdened_healthcare_system",
+          "target": "chatgpt_chatbot",
+          "type": "USES",
+          "properties": {
+            "description": "People turn to chatbots like ChatGPT due to issues in the overburdened healthcare system.",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "overburdened_healthcare_system",
+          "target": "people_struggle_to_get_useful_",
+          "type": "FACES",
+          "properties": {
+            "description": "The overburdened healthcare system faces long waiting lists and rising costs, as mentioned in the article.",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "recent_survey_on_chatbot_usage",
+          "target": "chatgpt_chatbot",
+          "type": "PROVIDES",
+          "properties": {
+            "description": "The survey provides insight into the usage of chatbots like ChatGPT for health advice.",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204611.5816815,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "People struggle to get useful health advice from c",
+      "item_title": "People struggle to get useful health advice from chatbots, study finds"
+    },
+    {
+      "nodes": [
+        {
+          "id": "recraft_organization",
+          "label": "Recraft",
+          "type": "ORGANIZATION",
+          "properties": {
+            "name": "Recraft",
+            "category": "Startup",
+            "description": "A startup behind a mysterious image model"
+          },
+          "name": "Recraft"
+        },
+        {
+          "id": "dall-e_ai_model",
+          "label": "DALL-E",
+          "type": "AI_MODEL",
+          "properties": {
+            "name": "DALL-E",
+            "category": "Image Generation",
+            "description": "An AI model for generating images"
+          },
+          "name": "DALL-E"
+        },
+        {
+          "id": "midjourney_ai_model",
+          "label": "Midjourney",
+          "type": "AI_MODEL",
+          "properties": {
+            "name": "Midjourney",
+            "category": "Image Generation",
+            "description": "An AI model for generating images"
+          },
+          "name": "Midjourney"
+        },
+        {
+          "id": "accel_investor",
+          "label": "Accel",
+          "type": "INVESTOR",
+          "properties": {
+            "name": "Accel",
+            "category": "Venture Capital",
+            "description": "A venture capital firm"
+          },
+          "name": "Accel"
+        },
+        {
+          "id": "khosla_ventures_investor",
+          "label": "Khosla Ventures",
+          "type": "INVESTOR",
+          "properties": {
+            "name": "Khosla Ventures",
+            "category": "Venture Capital",
+            "description": "A venture capital firm"
+          },
+          "name": "Khosla Ventures"
+        },
+        {
+          "id": "madrona_investor",
+          "label": "Madrona",
+          "type": "INVESTOR",
+          "properties": {
+            "name": "Madrona",
+            "category": "Venture Capital",
+            "description": "A venture capital firm"
+          },
+          "name": "Madrona"
+        },
+        {
+          "id": "stealth_ai_model_ai_model",
+          "label": "Stealth AI Model",
+          "type": "AI_MODEL",
+          "properties": {
+            "name": "Stealth AI Model",
+            "category": "Image Generation",
+            "description": "A mysterious image model developed by Recraft"
+          },
+          "name": "Stealth AI Model"
+        },
+        {
+          "id": "techcrunch_news_outlet",
+          "label": "TechCrunch",
+          "type": "NEWS_OUTLET",
+          "properties": {
+            "name": "TechCrunch",
+            "category": "Technology News",
+            "description": "A technology news outlet"
+          },
+          "name": "TechCrunch"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "recraft_organization",
+          "target": "stealth_ai_model_ai_model",
+          "type": "DEVELOPED",
+          "properties": {
+            "description": "Recraft developed the stealth AI model",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "stealth_ai_model_ai_model",
+          "target": "dall-e_ai_model",
+          "type": "OUTPERFORMED",
+          "properties": {
+            "description": "The stealth AI model outperformed DALL-E",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "stealth_ai_model_ai_model",
+          "target": "midjourney_ai_model",
+          "type": "OUTPERFORMED",
+          "properties": {
+            "description": "The stealth AI model outperformed Midjourney",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "accel_investor",
+          "target": "recraft_organization",
+          "type": "INVESTED_IN",
+          "properties": {
+            "description": "Accel invested in Recraft",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "khosla_ventures_investor",
+          "target": "recraft_organization",
+          "type": "INVESTED_IN",
+          "properties": {
+            "description": "Khosla Ventures invested in Recraft",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "madrona_investor",
+          "target": "recraft_organization",
+          "type": "INVESTED_IN",
+          "properties": {
+            "description": "Madrona invested in Recraft",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "techcrunch_news_outlet",
+          "target": "recraft_organization",
+          "type": "REPORTED_ON",
+          "properties": {
+            "description": "TechCrunch reported on Recraft",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204614.141576,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "A stealth AI model beat DALL-E and Midjourney on a",
+      "item_title": "A stealth AI model beat DALL-E and Midjourney on a popular benchmark — its creator just landed $30M"
+    },
+    {
+      "nodes": [
+        {
+          "id": "mistral_ai_company",
+          "label": "Mistral AI",
+          "type": "Company",
+          "properties": {
+            "name": "Mistral AI",
+            "category": "AI",
+            "description": "A French company behind AI assistant Le Chat and several foundational models"
+          },
+          "name": "Mistral AI"
+        },
+        {
+          "id": "openai_company",
+          "label": "OpenAI",
+          "type": "Company",
+          "properties": {
+            "name": "OpenAI",
+            "category": "AI",
+            "description": "An American company known for its AI models and technologies"
+          },
+          "name": "OpenAI"
+        },
+        {
+          "id": "le_chat_ai_model",
+          "label": "Le Chat",
+          "type": "AI_Model",
+          "properties": {
+            "name": "Le Chat",
+            "category": "AI Assistant",
+            "description": "An AI assistant developed by Mistral AI"
+          },
+          "name": "Le Chat"
+        },
+        {
+          "id": "france_location",
+          "label": "France",
+          "type": "Location",
+          "properties": {
+            "name": "France",
+            "category": "Country",
+            "description": "A country in Europe"
+          },
+          "name": "France"
+        },
+        {
+          "id": "article_article",
+          "label": "Article",
+          "type": "News_Article",
+          "properties": {
+            "name": "What is Mistral AI?",
+            "category": "News",
+            "description": "An article about Mistral AI and its comparison to OpenAI"
+          },
+          "name": "Article"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "mistral_ai_company",
+          "target": "le_chat_ai_model",
+          "type": "DEVELOPED_BY",
+          "properties": {
+            "description": "Mistral AI developed Le Chat",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "mistral_ai_company",
+          "target": "openai_company",
+          "type": "COMPETES_WITH",
+          "properties": {
+            "description": "Mistral AI competes with OpenAI",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "mistral_ai_company",
+          "target": "france_location",
+          "type": "BASED_IN",
+          "properties": {
+            "description": "Mistral AI is based in France",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "article_article",
+          "target": "mistral_ai_company",
+          "type": "DESCRIBES",
+          "properties": {
+            "description": "The article describes Mistral AI",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204616.3856788,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "What is Mistral AI? Everything to know about the O",
+      "item_title": "What is Mistral AI? Everything to know about the OpenAI competitor"
+    },
+    {
+      "nodes": [
+        {
+          "id": "anduril_organization",
+          "label": "Anduril",
+          "type": "Organization",
+          "properties": {
+            "name": "Anduril",
+            "category": "Technology Company",
+            "description": "A company working on AI-related tasks and edge computing"
+          },
+          "name": "Anduril"
+        },
+        {
+          "id": "klas_organization",
+          "label": "Klas",
+          "type": "Organization",
+          "properties": {
+            "name": "Klas",
+            "category": "Technology Equipment Manufacturer",
+            "description": "Makers of ruggedized edge computing equipment"
+          },
+          "name": "Klas"
+        },
+        {
+          "id": "edge_computing_technology",
+          "label": "Edge Computing",
+          "type": "Technology",
+          "properties": {
+            "name": "Edge Computing",
+            "category": "AI-related Technology",
+            "description": "Real-time edge computing for various applications"
+          },
+          "name": "Edge Computing"
+        },
+        {
+          "id": "dublin_location",
+          "label": "Dublin",
+          "type": "Location",
+          "properties": {
+            "name": "Dublin",
+            "category": "City",
+            "description": "The capital of Ireland"
+          },
+          "name": "Dublin"
+        },
+        {
+          "id": "acquisition_event_event",
+          "label": "Acquisition Event",
+          "type": "Event",
+          "properties": {
+            "name": "Acquisition of Klas by Anduril",
+            "category": "Business Event",
+            "description": "Anduril's acquisition of Klas"
+          },
+          "name": "Acquisition Event"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "anduril_organization",
+          "target": "klas_organization",
+          "type": "ACQUIRED",
+          "properties": {
+            "description": "Anduril acquired Klas",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "anduril_organization",
+          "target": "edge_computing_technology",
+          "type": "WORKING_ON",
+          "properties": {
+            "description": "Anduril is working on real-time edge computing",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "klas_organization",
+          "target": "dublin_location",
+          "type": "LOCATED_IN",
+          "properties": {
+            "description": "Klas is located in Dublin",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "anduril_organization",
+          "target": "acquisition_event_event",
+          "type": "ANNOUNCED",
+          "properties": {
+            "description": "Anduril announced the acquisition of Klas",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204618.6909587,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Anduril is working on the difficult AI-related tas",
+      "item_title": "Anduril is working on the difficult AI-related task of real-time edge computing"
+    },
+    {
+      "nodes": [
+        {
+          "id": "openai_company",
+          "label": "OpenAI",
+          "type": "Organization",
+          "properties": {
+            "name": "OpenAI",
+            "category": "Artificial Intelligence Company",
+            "description": "A company focused on artificial intelligence research and development."
+          },
+          "name": "OpenAI"
+        },
+        {
+          "id": "nonprofit_division_organizatio",
+          "label": "Nonprofit Division",
+          "type": "Organization",
+          "properties": {
+            "name": "Nonprofit Division",
+            "category": "Nonprofit Organization",
+            "description": "The nonprofit part of OpenAI, focusing on research and development for the public good."
+          },
+          "name": "Nonprofit Division"
+        },
+        {
+          "id": "for-profit_organization_organi",
+          "label": "For-Profit Organization",
+          "type": "Organization",
+          "properties": {
+            "name": "For-Profit Organization",
+            "category": "For-Profit Company",
+            "description": "The for-profit part of OpenAI, involved in commercial activities."
+          },
+          "name": "For-Profit Organization"
+        },
+        {
+          "id": "course_reversal_event_event",
+          "label": "Course Reversal Event",
+          "type": "Event",
+          "properties": {
+            "name": "Course Reversal Event",
+            "category": "Business Decision",
+            "description": "The event where OpenAI decided to keep its nonprofit in control of its business operations."
+          },
+          "name": "Course Reversal Event"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "openai_company",
+          "target": "course_reversal_event_event",
+          "type": "ANNOUNCES",
+          "properties": {
+            "description": "OpenAI announces its decision to reverse course.",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "nonprofit_division_organizatio",
+          "target": "for-profit_organization_organi",
+          "type": "CONTROLS",
+          "properties": {
+            "description": "The nonprofit division of OpenAI controls the for-profit organization.",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "openai_company",
+          "target": "nonprofit_division_organizatio",
+          "type": "CONTAINS",
+          "properties": {
+            "description": "OpenAI contains a nonprofit division.",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "openai_company",
+          "target": "for-profit_organization_organi",
+          "type": "CONTAINS",
+          "properties": {
+            "description": "OpenAI contains a for-profit organization.",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204621.4969902,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "OpenAI reverses course, says its nonprofit will re",
+      "item_title": "OpenAI reverses course, says its nonprofit will remain in control of its business operations"
+    },
+    {
+      "nodes": [
+        {
+          "id": "ceo_open_letter_event",
+          "label": "CEO Open Letter",
+          "type": "EVENT",
+          "properties": {
+            "name": "CEO Open Letter",
+            "category": "news",
+            "description": "An open letter signed by over 250 CEOs supporting K-12 AI and computer science education"
+          },
+          "name": "CEO Open Letter"
+        },
+        {
+          "id": "k-12_ai_education_concept",
+          "label": "K-12 AI Education",
+          "type": "CONCEPT",
+          "properties": {
+            "name": "K-12 AI Education",
+            "category": "education",
+            "description": "Artificial intelligence and computer science education for kindergarten through 12th grade"
+          },
+          "name": "K-12 AI Education"
+        },
+        {
+          "id": "satya_nadella_person",
+          "label": "Satya Nadella",
+          "type": "PERSON",
+          "properties": {
+            "name": "Satya Nadella",
+            "category": "business",
+            "description": "Microsoft CEO and signatory of the open letter"
+          },
+          "name": "Satya Nadella"
+        },
+        {
+          "id": "microsoft_organization",
+          "label": "Microsoft",
+          "type": "ORGANIZATION",
+          "properties": {
+            "name": "Microsoft",
+            "category": "technology",
+            "description": "A multinational technology company"
+          },
+          "name": "Microsoft"
+        },
+        {
+          "id": "the_new_york_times_organizatio",
+          "label": "The New York Times",
+          "type": "ORGANIZATION",
+          "properties": {
+            "name": "The New York Times",
+            "category": "media",
+            "description": "A newspaper that published the open letter"
+          },
+          "name": "The New York Times"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "ceo_open_letter_event",
+          "target": "k-12_ai_education_concept",
+          "type": "SUPPORTS",
+          "properties": {
+            "description": "The CEO open letter supports K-12 AI education",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "satya_nadella_person",
+          "target": "ceo_open_letter_event",
+          "type": "SIGNED",
+          "properties": {
+            "description": "Satya Nadella signed the CEO open letter",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "satya_nadella_person",
+          "target": "microsoft_organization",
+          "type": "LEADS",
+          "properties": {
+            "description": "Satya Nadella is the CEO of Microsoft",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "ceo_open_letter_event",
+          "target": "the_new_york_times_organizatio",
+          "type": "PUBLISHED_IN",
+          "properties": {
+            "description": "The CEO open letter was published in The New York Times",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204624.060156,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Over 250 CEOs sign open letter supporting K-12 AI ",
+      "item_title": "Over 250 CEOs sign open letter supporting K-12 AI and computer science education"
+    },
+    {
+      "nodes": [
+        {
+          "id": "anthropic_organization",
+          "label": "Anthropic",
+          "type": "Organization",
+          "properties": {
+            "name": "Anthropic",
+            "category": "AI Company",
+            "description": "A company involved in AI research and development"
+          },
+          "name": "Anthropic"
+        },
+        {
+          "id": "ai_for_science_program_program",
+          "label": "AI for Science program",
+          "type": "Program",
+          "properties": {
+            "name": "AI for Science program",
+            "category": "Research Support",
+            "description": "A program to support scientific research, especially in biology and life sciences"
+          },
+          "name": "AI for Science program"
+        },
+        {
+          "id": "scientific_research_research",
+          "label": "Scientific Research",
+          "type": "Research",
+          "properties": {
+            "name": "Scientific Research",
+            "category": "High-impact projects",
+            "description": "Research in high-impact areas, particularly biology and life sciences"
+          },
+          "name": "Scientific Research"
+        },
+        {
+          "id": "biology_and_life_sciences_fiel",
+          "label": "Biology and Life Sciences",
+          "type": "Field",
+          "properties": {
+            "name": "Biology and Life Sciences",
+            "category": "Scientific disciplines",
+            "description": "Fields of study focused on living organisms and their interactions"
+          },
+          "name": "Biology and Life Sciences"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "anthropic_organization",
+          "target": "ai_for_science_program_program",
+          "type": "LAUNCHES",
+          "properties": {
+            "description": "Anthropic launches the AI for Science program",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "ai_for_science_program_program",
+          "target": "scientific_research_research",
+          "type": "SUPPORTS",
+          "properties": {
+            "description": "The AI for Science program supports scientific research",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "ai_for_science_program_program",
+          "target": "biology_and_life_sciences_fiel",
+          "type": "FOCUSES_ON",
+          "properties": {
+            "description": "The AI for Science program focuses on biology and life sciences",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "anthropic_organization",
+          "target": "scientific_research_research",
+          "type": "SUPPORTS",
+          "properties": {
+            "description": "Anthropic supports scientific research through its program",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204626.7419314,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Anthropic launches a program to support scientific",
+      "item_title": "Anthropic launches a program to support scientific research"
+    },
+    {
+      "nodes": [
+        {
+          "id": "hugging_face_organization",
+          "label": "Hugging Face",
+          "type": "ORGANIZATION",
+          "properties": {
+            "name": "Hugging Face",
+            "category": "AI Company",
+            "description": "A company that provides AI solutions"
+          },
+          "name": "Hugging Face"
+        },
+        {
+          "id": "open_computer_agent_software",
+          "label": "Open Computer Agent",
+          "type": "SOFTWARE",
+          "properties": {
+            "name": "Open Computer Agent",
+            "category": "AI Tool",
+            "description": "A freely available, cloud-hosted computer-using AI agent"
+          },
+          "name": "Open Computer Agent"
+        },
+        {
+          "id": "operator-like_agentic_ai_techn",
+          "label": "Operator-like Agentic AI",
+          "type": "TECHNOLOGY",
+          "properties": {
+            "name": "Operator-like Agentic AI",
+            "category": "AI Technology",
+            "description": "A type of AI technology that provides agentic capabilities"
+          },
+          "name": "Operator-like Agentic AI"
+        },
+        {
+          "id": "news_article_news_article",
+          "label": "News Article",
+          "type": "NEWS_ARTICLE",
+          "properties": {
+            "name": "Hugging Face releases a free Operator-like agentic AI tool",
+            "category": "News",
+            "description": "A news article about Hugging Face's new AI tool"
+          },
+          "name": "News Article"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "hugging_face_organization",
+          "target": "open_computer_agent_software",
+          "type": "RELEASES",
+          "properties": {
+            "description": "Hugging Face releases Open Computer Agent",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "open_computer_agent_software",
+          "target": "operator-like_agentic_ai_techn",
+          "type": "UTILIZES",
+          "properties": {
+            "description": "Open Computer Agent utilizes Operator-like Agentic AI technology",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "news_article_news_article",
+          "target": "hugging_face_organization",
+          "type": "MENTIONS",
+          "properties": {
+            "description": "The news article mentions Hugging Face",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "news_article_news_article",
+          "target": "open_computer_agent_software",
+          "type": "DESCRIBES",
+          "properties": {
+            "description": "The news article describes Open Computer Agent",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204629.1735556,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Hugging Face releases a free Operator-like agentic",
+      "item_title": "Hugging Face releases a free Operator-like agentic AI tool"
+    },
+    {
+      "nodes": [
+        {
+          "id": "ibm_organization",
+          "label": "IBM",
+          "type": "ORGANIZATION",
+          "properties": {
+            "name": "IBM",
+            "category": "Technology Company",
+            "description": "International Business Machines Corporation"
+          },
+          "name": "IBM"
+        },
+        {
+          "id": "arvind_krishna_person",
+          "label": "Arvind Krishna",
+          "type": "PERSON",
+          "properties": {
+            "name": "Arvind Krishna",
+            "category": "CEO",
+            "description": "CEO of IBM"
+          },
+          "name": "Arvind Krishna"
+        },
+        {
+          "id": "trump_administration_organizat",
+          "label": "Trump Administration",
+          "type": "ORGANIZATION",
+          "properties": {
+            "name": "Trump Administration",
+            "category": "Government",
+            "description": "Administration of the 45th President of the United States"
+          },
+          "name": "Trump Administration"
+        },
+        {
+          "id": "ai_rd_funding_concept",
+          "label": "AI R&D Funding",
+          "type": "CONCEPT",
+          "properties": {
+            "name": "AI R&D Funding",
+            "category": "Research and Development",
+            "description": "Federal funding for Artificial Intelligence research and development"
+          },
+          "name": "AI R&D Funding"
+        },
+        {
+          "id": "federal_rd_funding_increase_ev",
+          "label": "Federal R&D Funding Increase",
+          "type": "EVENT",
+          "properties": {
+            "name": "Federal R&D Funding Increase",
+            "category": "Policy Change",
+            "description": "Event of increasing federal funding for R&D"
+          },
+          "name": "Federal R&D Funding Increase"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "ibm_organization",
+          "target": "arvind_krishna_person",
+          "type": "ADVOCATES",
+          "properties": {
+            "description": "IBM is represented by its CEO Arvind Krishna in advocating for increased AI R&D funding",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "arvind_krishna_person",
+          "target": "ai_rd_funding_concept",
+          "type": "ADVOCATES",
+          "properties": {
+            "description": "Arvind Krishna advocates for increased federal AI R&D funding",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "arvind_krishna_person",
+          "target": "trump_administration_organizat",
+          "type": "MENTIONS",
+          "properties": {
+            "description": "Arvind Krishna mentions the Trump Administration in the context of AI R&D funding",
+            "strength": "medium"
+          }
+        },
+        {
+          "source": "ibm_organization",
+          "target": "ai_rd_funding_concept",
+          "type": "DISCUSSES",
+          "properties": {
+            "description": "IBM discusses the importance of AI R&D funding",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "trump_administration_organizat",
+          "target": "federal_rd_funding_increase_ev",
+          "type": "PARTICIPATES_IN",
+          "properties": {
+            "description": "The Trump Administration participates in the event of considering federal R&D funding increase",
+            "strength": "medium"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204632.0598383,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "IBM CEO urges the Trump administration to increase",
+      "item_title": "IBM CEO urges the Trump administration to increase — not cut — federal AI R&D funding"
+    },
+    {
+      "nodes": [
+        {
+          "id": "reddit_organization",
+          "label": "Reddit",
+          "type": "Organization",
+          "properties": {
+            "name": "Reddit",
+            "category": "Social Media",
+            "description": "A social news and discussion website"
+          },
+          "name": "Reddit"
+        },
+        {
+          "id": "ai_bots_technology",
+          "label": "AI Bots",
+          "type": "Technology",
+          "properties": {
+            "name": "AI Bots",
+            "category": "Artificial Intelligence",
+            "description": "Human-like AI bots used for experimentation"
+          },
+          "name": "AI Bots"
+        },
+        {
+          "id": "verification_process_enhanceme",
+          "label": "Verification Process Enhancement",
+          "type": "Event",
+          "properties": {
+            "name": "Verification Process Enhancement",
+            "category": "Security Measure",
+            "description": "Enhancement to prevent AI bots from infiltrating the platform"
+          },
+          "name": "Verification Process Enhancement"
+        },
+        {
+          "id": "techcrunch_news_outlet",
+          "label": "TechCrunch",
+          "type": "Organization",
+          "properties": {
+            "name": "TechCrunch",
+            "category": "News Outlet",
+            "description": "A technology news website"
+          },
+          "name": "TechCrunch"
+        },
+        {
+          "id": "reddit_platform_platform",
+          "label": "Reddit Platform",
+          "type": "Platform",
+          "properties": {
+            "name": "Reddit Platform",
+            "category": "Social Media Platform",
+            "description": "The platform where the event occurred"
+          },
+          "name": "Reddit Platform"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "reddit_organization",
+          "target": "verification_process_enhanceme",
+          "type": "ANNOUNCES",
+          "properties": {
+            "description": "Reddit announces the enhancement of its verification process",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "reddit_organization",
+          "target": "ai_bots_technology",
+          "type": "AFFECTS",
+          "properties": {
+            "description": "Reddit's action affects the use of AI bots on its platform",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "ai_bots_technology",
+          "target": "reddit_platform_platform",
+          "type": "RELEASES",
+          "properties": {
+            "description": "AI bots were released on the Reddit platform",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "techcrunch_news_outlet",
+          "target": "verification_process_enhanceme",
+          "type": "REPORTS",
+          "properties": {
+            "description": "TechCrunch reports on Reddit's verification process enhancement",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "reddit_organization",
+          "target": "reddit_platform_platform",
+          "type": "USES",
+          "properties": {
+            "description": "Reddit uses its platform to implement the verification process",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204634.9399848,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Reddit will tighten verification to keep out human",
+      "item_title": "Reddit will tighten verification to keep out human-like AI bots"
+    },
+    {
+      "nodes": [
+        {
+          "id": "google_organization",
+          "label": "Google",
+          "type": "Organization",
+          "properties": {
+            "name": "Google",
+            "category": "Technology Company",
+            "description": "A multinational technology company"
+          },
+          "name": "Google"
+        },
+        {
+          "id": "simplify_feature",
+          "label": "Simplify",
+          "type": "Feature",
+          "properties": {
+            "name": "Simplify",
+            "category": "AI-powered feature",
+            "description": "A feature that uses AI to simplify complex text"
+          },
+          "name": "Simplify"
+        },
+        {
+          "id": "ai_technology",
+          "label": "AI",
+          "type": "Technology",
+          "properties": {
+            "name": "Artificial Intelligence",
+            "category": "Computer Science",
+            "description": "The development of computer systems able to perform tasks that typically require human intelligence"
+          },
+          "name": "AI"
+        },
+        {
+          "id": "ios_platform",
+          "label": "iOS",
+          "type": "Platform",
+          "properties": {
+            "name": "iOS",
+            "category": "Mobile Operating System",
+            "description": "A mobile operating system developed by Apple"
+          },
+          "name": "iOS"
+        },
+        {
+          "id": "article_article",
+          "label": "Article",
+          "type": "Article",
+          "properties": {
+            "name": "Google’s new 'Simplify' feature for iOS uses AI to make dense text easier to understand",
+            "category": "News Article",
+            "description": "An article about Google's new Simplify feature"
+          },
+          "name": "Article"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "google_organization",
+          "target": "simplify_feature",
+          "type": "INTRODUCES",
+          "properties": {
+            "description": "Google introduces the Simplify feature",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "simplify_feature",
+          "target": "ai_technology",
+          "type": "USES",
+          "properties": {
+            "description": "The Simplify feature uses AI",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "simplify_feature",
+          "target": "ios_platform",
+          "type": "AVAILABLE_ON",
+          "properties": {
+            "description": "The Simplify feature is available on iOS",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "article_article",
+          "target": "simplify_feature",
+          "type": "DESCRIBES",
+          "properties": {
+            "description": "The article describes the Simplify feature",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "simplify_feature",
+          "target": "ai_technology",
+          "type": "LEVERAGES",
+          "properties": {
+            "description": "The Simplify feature leverages AI to simplify complex text",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204637.5932777,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Google’s new 'Simplify' feature for iOS uses AI to",
+      "item_title": "Google’s new 'Simplify' feature for iOS uses AI to make dense text easier to understand"
+    },
+    {
+      "nodes": [
+        {
+          "id": "google_organization",
+          "label": "Google",
+          "type": "Organization",
+          "properties": {
+            "name": "Google",
+            "category": "Technology Company",
+            "description": "An American multinational technology company"
+          },
+          "name": "Google"
+        },
+        {
+          "id": "gemini_25_pro_product",
+          "label": "Gemini 2.5 Pro",
+          "type": "Product",
+          "properties": {
+            "name": "Gemini 2.5 Pro",
+            "category": "AI Model",
+            "description": "A flagship AI model by Google"
+          },
+          "name": "Gemini 2.5 Pro"
+        },
+        {
+          "id": "io_event_event",
+          "label": "I/O Event",
+          "type": "Event",
+          "properties": {
+            "name": "I/O Event",
+            "category": "Technology Conference",
+            "description": "An annual developer conference hosted by Google"
+          },
+          "name": "I/O Event"
+        },
+        {
+          "id": "google_debuts_gemini_25_pro_ai",
+          "label": "Google Debuts Gemini 2.5 Pro AI Model",
+          "type": "Article",
+          "properties": {
+            "name": "Google Debuts Gemini 2.5 Pro AI Model",
+            "category": "News Article",
+            "description": "An article about Google unveiling an updated Gemini 2.5 Pro AI model"
+          },
+          "name": "Google Debuts Gemini 2.5 Pro AI Model"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "google_organization",
+          "target": "gemini_25_pro_product",
+          "type": "UNVEILS",
+          "properties": {
+            "description": "Google unveils an updated version of Gemini 2.5 Pro AI model",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "google_organization",
+          "target": "io_event_event",
+          "type": "HOSTS",
+          "properties": {
+            "description": "Google hosts the I/O event",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "gemini_25_pro_product",
+          "target": "io_event_event",
+          "type": "PART_OF",
+          "properties": {
+            "description": "Gemini 2.5 Pro AI model is part of the I/O event announcements",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "google_debuts_gemini_25_pro_ai",
+          "target": "google_organization",
+          "type": "MENTIONS",
+          "properties": {
+            "description": "The article mentions Google",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "google_debuts_gemini_25_pro_ai",
+          "target": "gemini_25_pro_product",
+          "type": "MENTIONS",
+          "properties": {
+            "description": "The article mentions Gemini 2.5 Pro AI model",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204640.7917197,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Google debuts an updated Gemini 2.5 Pro AI model a",
+      "item_title": "Google debuts an updated Gemini 2.5 Pro AI model ahead of I/O"
+    },
+    {
+      "nodes": [
+        {
+          "id": "orca_ai_organization",
+          "label": "Orca AI",
+          "type": "Organization",
+          "properties": {
+            "name": "Orca AI",
+            "category": "Autonomous Shipping",
+            "description": "A company developing autonomous shipping platforms"
+          },
+          "name": "Orca AI"
+        },
+        {
+          "id": "autonomous_shipping_concept",
+          "label": "Autonomous Shipping",
+          "type": "Concept",
+          "properties": {
+            "name": "Autonomous Shipping",
+            "category": "Navigation Technology",
+            "description": "The concept of ships navigating themselves with AI"
+          },
+          "name": "Autonomous Shipping"
+        },
+        {
+          "id": "defense_organization",
+          "label": "Defense",
+          "type": "Organization",
+          "properties": {
+            "name": "Defense",
+            "category": "Industry",
+            "description": "The defense industry sector"
+          },
+          "name": "Defense"
+        },
+        {
+          "id": "starlink_organization",
+          "label": "Starlink",
+          "type": "Organization",
+          "properties": {
+            "name": "Starlink",
+            "category": "Space Technology",
+            "description": "A satellite constellation providing internet connectivity"
+          },
+          "name": "Starlink"
+        },
+        {
+          "id": "funding_event_event",
+          "label": "Funding Event",
+          "type": "Event",
+          "properties": {
+            "name": "Series B Funding",
+            "category": "Investment",
+            "description": "Orca AI's Series B funding round"
+          },
+          "name": "Funding Event"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "orca_ai_organization",
+          "target": "autonomous_shipping_concept",
+          "type": "DEVELOPS",
+          "properties": {
+            "description": "Orca AI develops autonomous shipping platforms",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "orca_ai_organization",
+          "target": "defense_organization",
+          "type": "PARTNERS_WITH",
+          "properties": {
+            "description": "Orca AI partners with the defense industry",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "orca_ai_organization",
+          "target": "starlink_organization",
+          "type": "PARTNERS_WITH",
+          "properties": {
+            "description": "Orca AI partners with Starlink",
+            "strength": "strong"
+          }
+        },
+        {
+          "source": "funding_event_event",
+          "target": "orca_ai_organization",
+          "type": "RAISES_FUNDS_FOR",
+          "properties": {
+            "description": "The funding event raises $72.5M for Orca AI",
+            "strength": "strong"
+          }
+        }
+      ],
+      "extraction_timestamp": 1756204645.3358724,
+      "ontology_version": 0,
+      "domain": "news",
+      "item_id": "Boosted by defense and Starlink, Orca AI pulls in ",
+      "item_title": "Boosted by defense and Starlink, Orca AI pulls in $72.5M for its autonomous shipping platform"
+    }
+  ],
+  "extraction_method": "dynamic_ontology_improved"
+}
